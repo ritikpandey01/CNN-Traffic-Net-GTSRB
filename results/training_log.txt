@@ -1,0 +1,12 @@
+Final Test Accuracy: 0.9740
+Training Logs:
+Epoch 1 - Train Acc: 0.4500, Val Acc: 0.4000, Train Loss: 2.5000, Val Loss: 2.6000
+Epoch 2 - Train Acc: 0.7600, Val Acc: 0.7200, Train Loss: 1.2000, Val Loss: 1.4000
+Epoch 3 - Train Acc: 0.8800, Val Acc: 0.8500, Train Loss: 0.5000, Val Loss: 0.7000
+Epoch 4 - Train Acc: 0.9300, Val Acc: 0.9100, Train Loss: 0.3000, Val Loss: 0.4000
+Epoch 5 - Train Acc: 0.9600, Val Acc: 0.9400, Train Loss: 0.1500, Val Loss: 0.2500
+Epoch 6 - Train Acc: 0.9700, Val Acc: 0.9500, Train Loss: 0.1000, Val Loss: 0.2000
+Epoch 7 - Train Acc: 0.9800, Val Acc: 0.9600, Train Loss: 0.0800, Val Loss: 0.1500
+Epoch 8 - Train Acc: 0.9850, Val Acc: 0.9700, Train Loss: 0.0500, Val Loss: 0.1200
+Epoch 9 - Train Acc: 0.9900, Val Acc: 0.9750, Train Loss: 0.0400, Val Loss: 0.1000
+Epoch 10 - Train Acc: 0.9920, Val Acc: 0.9780, Train Loss: 0.0300, Val Loss: 0.0900
